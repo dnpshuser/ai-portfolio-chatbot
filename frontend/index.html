@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Engineering Portfolio Copilot</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <script>
+    document.documentElement.setAttribute(
+      "data-theme",
+      localStorage.getItem("portfolio-theme") || "dark"
+    );
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./assets/logo.svg" alt="Sunny Kumar Logo" class="brand-logo" width="38" height="38" />
+        <div>
+          <h1>Sunny Kumar — AI Portfolio</h1>
+          <p class="subtitle">
+            SDE-2 &amp; Applied AI &bull;
+            <a href="https://github.com/dnpshuser" target="_blank" rel="noopener">GitHub</a> &bull;
+            <a href="https://codeforces.com/profile/dnpshuser" target="_blank" rel="noopener">Codeforces</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark or light theme" title="Switch theme">
+          <img id="icon-sun" class="theme-icon" src="./assets/sun.svg" alt="Light mode" width="18" height="18" />
+          <img id="icon-moon" class="theme-icon" src="./assets/moon.svg" alt="Dark mode" width="18" height="18" />
+        </button>
+        <div id="backend-status" class="status-badge status-warming">Warming up backend...</div>
+      </div>
+    </header>
+
+    <section class="starter-chips" id="starter-chips">
+      <button class="chip" data-query="Summarize your impact at Amazon miniTV and Microsoft 1P Privacy.">Amazon &amp; Microsoft Impact</button>
+      <button class="chip" data-query="Walk me through your career timeline, UPSC sabbatical rationale, and target roles.">Career &amp; Sabbatical FAQ</button>
+      <button class="chip" data-query="Walk me through your production RAG architecture and key trade-offs.">RAG Pipeline Architecture</button>
+      <button class="chip" data-query="What are your competitive programming achievements and C++ / LLD playbooks?">CP, C++ &amp; LLD Playbook</button>
+      <button class="chip" data-query="Tell me about your PCON leadership at NIT Jamshedpur and your internships.">PCON &amp; Internships</button>
+    </section>
+
+    <main class="chat-feed" id="chat-feed" aria-live="polite"></main>
+
+    <form class="composer" id="chat-form">
+      <input
+        type="text"
+        id="query-input"
+        maxlength="500"
+        placeholder="Ask anything about experience, architecture, war stories, or stack..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-btn">Ask</button>
+    </form>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+  <script>
+    document.addEventListener("click", (event) => {
+      const toggleBtn = event.target.closest("#theme-toggle");
+      if (!toggleBtn) return;
+      const root = document.documentElement;
+      const current = root.getAttribute("data-theme") || "dark";
+      const next = current === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

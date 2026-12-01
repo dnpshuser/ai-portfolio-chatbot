@@ -1,0 +1,7 @@
+zignore/
+.env
+.venv/
+__pycache__/
+*.pyc
+data/qdrant_local/
+data/semantic_cache.json

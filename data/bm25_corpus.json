@@ -1,0 +1,1802 @@
+[
+  {
+    "child_id": "arch_blog_management__sec1__c0",
+    "parent_id": "parent:arch_blog_management:1",
+    "doc_id": "arch_blog_management",
+    "title": "Authenticated Blog Management System Web Application (Architecture & Core Features)",
+    "category": "architecture",
+    "text": "Authenticated Blog Management System Web Application \u2014 Architecture & Core Features [Timeframe: 2020-2022 | Stack: Node.js, Express.js, Passport.js, MongoDB, bcrypt, EJS, Bootstrap] Developed a full-stack article and blog publishing platform using No"
+  },
+  {
+    "child_id": "arch_blog_management__sec1__c1",
+    "parent_id": "parent:arch_blog_management:1",
+    "doc_id": "arch_blog_management",
+    "title": "Authenticated Blog Management System Web Application (Architecture & Core Features)",
+    "category": "architecture",
+    "text": "le and blog publishing platform using Node.js, Express.js, MongoDB, EJS, and Bootstrap that enables users to register, authenticate, publish articles, and engage via comments."
+  },
+  {
+    "child_id": "arch_blog_management__sec2__c0",
+    "parent_id": "parent:arch_blog_management:2",
+    "doc_id": "arch_blog_management",
+    "title": "Authenticated Blog Management System Web Application (Authentication & Authorization Controls)",
+    "category": "architecture",
+    "text": "Authenticated Blog Management System Web Application \u2014 Authentication & Authorization Controls [Timeframe: 2020-2022 | Stack: Node.js, Express.js, Passport.js, MongoDB, bcrypt, EJS, Bootstrap] - **Session Authentication & Password Hashing:** Implemen"
+  },
+  {
+    "child_id": "arch_blog_management__sec2__c1",
+    "parent_id": "parent:arch_blog_management:2",
+    "doc_id": "arch_blog_management",
+    "title": "Authenticated Blog Management System Web Application (Authentication & Authorization Controls)",
+    "category": "architecture",
+    "text": "ntication & Password Hashing:** Implemented user authentication using the **Passport.js** local strategy and secured stored credentials in MongoDB using **bcrypt** cryptographic password hashing."
+  },
+  {
+    "child_id": "arch_blog_management__sec2__c2",
+    "parent_id": "parent:arch_blog_management:2",
+    "doc_id": "arch_blog_management",
+    "title": "Authenticated Blog Management System Web Application (Authentication & Authorization Controls)",
+    "category": "architecture",
+    "text": "- **Ownership-Based Access Control:** Enforced authorization checks across routes so post creation, editing, deletion, and commenting privileges dynamically adapt to the authenticated user's identity and ownership level."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec1__c0",
+    "parent_id": "parent:arch_productivity_timer_pwa:1",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Problem & Product Constraints)",
+    "category": "architecture",
+    "text": "Nested Category Productivity Stopwatch Progressive Web App \u2014 Problem & Product Constraints [Timeframe: 2026 | Stack: JavaScript, HTML5, CSS3, PWA, Service Workers, GitHub Pages] Standard Pomodoro timers only track flat single-session countdowns and l"
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec1__c1",
+    "parent_id": "parent:arch_productivity_timer_pwa:1",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Problem & Product Constraints)",
+    "category": "architecture",
+    "text": "ack flat single-session countdowns and lose context across multi-domain daily schedules."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec1__c2",
+    "parent_id": "parent:arch_productivity_timer_pwa:1",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Problem & Product Constraints)",
+    "category": "architecture",
+    "text": "The goal was to build a zero-latency, offline-first Progressive Web App (PWA) capable of tracking nested time allocations across four primary life domains\u2014Sleep, Productivity, Mandate, and Leisure\u2014with zero recurring hosting costs."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec2__c0",
+    "parent_id": "parent:arch_productivity_timer_pwa:2",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Architecture & State Management)",
+    "category": "architecture",
+    "text": "Nested Category Productivity Stopwatch Progressive Web App \u2014 Architecture & State Management [Timeframe: 2026 | Stack: JavaScript, HTML5, CSS3, PWA, Service Workers, GitHub Pages] - **Client-Side State Engine:** Implemented an event-driven timer stat"
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec2__c1",
+    "parent_id": "parent:arch_productivity_timer_pwa:2",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Architecture & State Management)",
+    "category": "architecture",
+    "text": "* Implemented an event-driven timer state machine in vanilla JavaScript that prevents drift across browser tab throttling by computing elapsed durations from monotonic `Date.now()` timestamps rather than relying on `setInterval` tick counts."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec2__c2",
+    "parent_id": "parent:arch_productivity_timer_pwa:2",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Architecture & State Management)",
+    "category": "architecture",
+    "text": "g on `setInterval` tick counts."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec2__c3",
+    "parent_id": "parent:arch_productivity_timer_pwa:2",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Architecture & State Management)",
+    "category": "architecture",
+    "text": "- **Offline-First PWA Layer:** Configured a Web App Manifest and Service Worker caching strategy so the app installs natively on desktop and mobile devices and operates reliably without network connectivity."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec2__c4",
+    "parent_id": "parent:arch_productivity_timer_pwa:2",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (Architecture & State Management)",
+    "category": "architecture",
+    "text": "s reliably without network connectivity. - **Zero-Cost Static Deployment:** Hosted directly on GitHub Pages (`dnpshuser/productivity-timer`) with local browser storage (`localStorage`) for instant read/write persistence and JSON export/import backups."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec3__c0",
+    "parent_id": "parent:arch_productivity_timer_pwa:3",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (What I Would Change at 10x Scale)",
+    "category": "architecture",
+    "text": "Nested Category Productivity Stopwatch Progressive Web App \u2014 What I Would Change at 10x Scale [Timeframe: 2026 | Stack: JavaScript, HTML5, CSS3, PWA, Service Workers, GitHub Pages] To support cross-device real-time sync for thousands of users, I woul"
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec3__c1",
+    "parent_id": "parent:arch_productivity_timer_pwa:3",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (What I Would Change at 10x Scale)",
+    "category": "architecture",
+    "text": "time sync for thousands of users, I would introduce an append-only event log (`TIMER_STARTED`, `TIMER_PAUSED`, `CATEGORY_SWITCHED`) synced to a lightweight backend (FastAPI + PostgreSQL) using idempotency keys and last-write-wins conflict resolution."
+  },
+  {
+    "child_id": "arch_productivity_timer_pwa__sec3__c2",
+    "parent_id": "parent:arch_productivity_timer_pwa:3",
+    "doc_id": "arch_productivity_timer_pwa",
+    "title": "Nested Category Productivity Stopwatch Progressive Web App (What I Would Change at 10x Scale)",
+    "category": "architecture",
+    "text": "and last-write-wins conflict resolution."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec1__c0",
+    "parent_id": "parent:arch_rbac_rag_capstone:1",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Problem & Multi-Tenant Security Requirements)",
+    "category": "architecture",
+    "text": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine \u2014 Problem & Multi-Tenant Security Requirements [Timeframe: 2026 | Stack: Python, ChromaDB, Hybrid Search, RRF, Listwise Reranking, Semantic Caching] Standard RAG pipelines fail in multi-te"
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec1__c1",
+    "parent_id": "parent:arch_rbac_rag_capstone:1",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Problem & Multi-Tenant Security Requirements)",
+    "category": "architecture",
+    "text": "Standard RAG pipelines fail in multi-tenant enterprise environments in two ways: pure dense vector search misses exact identifiers (such as error codes or internal IDs), and shared semantic caches risk leaking restricted answers across users with di"
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec1__c2",
+    "parent_id": "parent:arch_rbac_rag_capstone:1",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Problem & Multi-Tenant Security Requirements)",
+    "category": "architecture",
+    "text": "restricted answers across users with different access roles."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec1__c3",
+    "parent_id": "parent:arch_rbac_rag_capstone:1",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Problem & Multi-Tenant Security Requirements)",
+    "category": "architecture",
+    "text": "Built a modular 10-stage Python RAG engine (`rag_capstone.py`) enforcing strict role-based isolation from retrieval through caching."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c0",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine \u2014 End-to-End Retrieval & Guardrail Architecture [Timeframe: 2026 | Stack: Python, ChromaDB, Hybrid Search, RRF, Listwise Reranking, Semantic Caching] - **RBAC-Isolated Semantic Cache:** Pa"
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c1",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "] - **RBAC-Isolated Semantic Cache:** Partitioned semantic cache lookups by user role (`role_id`) so cached responses only serve users with matching permissions, preventing cross-tenant data leakage while eliminating redundant LLM calls on repeated q"
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c2",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "nating redundant LLM calls on repeated queries."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c3",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "- **Pre-Filtered Hybrid Search + RRF:** Applied mandatory metadata filters before combining dense vector embeddings (ChromaDB) and sparse lexical matching via Reciprocal Rank Fusion (RRF), ensuring both exact error codes and semantic paraphrases surf"
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c4",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "rror codes and semantic paraphrases surface reliably."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c5",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "- **Single-Batch Listwise Reranking & Parent Resolution:** Scored top candidates in a single structured LLM pass to prune false positives, then resolved winning child chunks to full parent runbooks for complete generation context."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec2__c6",
+    "parent_id": "parent:arch_rbac_rag_capstone:2",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (End-to-End Retrieval & Guardrail Architecture)",
+    "category": "architecture",
+    "text": "unbooks for complete generation context. - **XML Prompt-Injection Sandboxing:** Wrapped retrieved documents in explicit `<untrusted_context>` delimiters so adversarial instructions embedded inside indexed documents cannot override system rules."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec3__c0",
+    "parent_id": "parent:arch_rbac_rag_capstone:3",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine \u2014 Key Engineering Trade-Offs [Timeframe: 2026 | Stack: Python, ChromaDB, Hybrid Search, RRF, Listwise Reranking, Semantic Caching] - **Metadata Pre-Filtering vs."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec3__c1",
+    "parent_id": "parent:arch_rbac_rag_capstone:3",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "Caching] - **Metadata Pre-Filtering vs. Post-Filtering:** Enforced RBAC filters inside the vector query layer rather than filtering after Top-K retrieval, eliminating Top-K starvation where authorized documents get crowded out by higher-scoring unauthorized chunks."
+  },
+  {
+    "child_id": "arch_rbac_rag_capstone__sec3__c2",
+    "parent_id": "parent:arch_rbac_rag_capstone:3",
+    "doc_id": "arch_rbac_rag_capstone",
+    "title": "Multi-Tenant RBAC Retrieval-Augmented Generation (RAG) Engine (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "t by higher-scoring unauthorized chunks. - **Lineage-Tracked Cache Invalidation:** Indexed cached answers against their contributing `parent_id`s so updating a single runbook selectively purges only affected cache entries rather than flushing the entire cache."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec1__c0",
+    "parent_id": "parent:arch_spaced_repetition_pwa:1",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Problem & Scheduling Algorithm)",
+    "category": "architecture",
+    "text": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA \u2014 Problem & Scheduling Algorithm [Timeframe: 2026 | Stack: JavaScript, PWA, Google Sheets API, Spaced Repetition, REST] High-volume technical and competitive exam preparation fails without s"
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec1__c1",
+    "parent_id": "parent:arch_spaced_repetition_pwa:1",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Problem & Scheduling Algorithm)",
+    "category": "architecture",
+    "text": "etitive exam preparation fails without systematic active recall."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec1__c2",
+    "parent_id": "parent:arch_spaced_repetition_pwa:1",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Problem & Scheduling Algorithm)",
+    "category": "architecture",
+    "text": "To prevent forgetting curves without paying for managed database infrastructure, this PWA implements a deterministic spaced-repetition scheduler across Day 0, Day 1, Day 3, Day 7, and Day 30 review intervals."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec2__c0",
+    "parent_id": "parent:arch_spaced_repetition_pwa:2",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Architecture & Storage Trade-Offs)",
+    "category": "architecture",
+    "text": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA \u2014 Architecture & Storage Trade-Offs [Timeframe: 2026 | Stack: JavaScript, PWA, Google Sheets API, Spaced Repetition, REST] - **Serverless Relational Backing:** Used Google Sheets as a zero-c"
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec2__c1",
+    "parent_id": "parent:arch_spaced_repetition_pwa:2",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Architecture & Storage Trade-Offs)",
+    "category": "architecture",
+    "text": "acking:** Used Google Sheets as a zero-cost, human-inspectable cloud datastore accessed via REST endpoints, allowing both programmatic PWA updates and manual spreadsheet auditing."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec2__c2",
+    "parent_id": "parent:arch_spaced_repetition_pwa:2",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Architecture & Storage Trade-Offs)",
+    "category": "architecture",
+    "text": "- **Queue Prioritization Engine:** On load, the client computes overdue and due-today revision items sorted by interval decay priority so high-risk topics surface first."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec2__c3",
+    "parent_id": "parent:arch_spaced_repetition_pwa:2",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Architecture & Storage Trade-Offs)",
+    "category": "architecture",
+    "text": "- **Trade-Offs Accepted:** Accepted Google Sheets API rate limits (~60 requests/minute) and higher write latency (~300\u2013500ms) in exchange for $0 infrastructure cost, built-in version history, and zero database maintenance for single-user and small-gr"
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec2__c4",
+    "parent_id": "parent:arch_spaced_repetition_pwa:2",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (Architecture & Storage Trade-Offs)",
+    "category": "architecture",
+    "text": "maintenance for single-user and small-group sharing."
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec3__c0",
+    "parent_id": "parent:arch_spaced_repetition_pwa:3",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (What I Would Change at 10x Scale)",
+    "category": "architecture",
+    "text": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA \u2014 What I Would Change at 10x Scale [Timeframe: 2026 | Stack: JavaScript, PWA, Google Sheets API, Spaced Repetition, REST] For multi-tenant public usage, I would migrate storage from Google S"
+  },
+  {
+    "child_id": "arch_spaced_repetition_pwa__sec3__c1",
+    "parent_id": "parent:arch_spaced_repetition_pwa:3",
+    "doc_id": "arch_spaced_repetition_pwa",
+    "title": "Google Sheets-Backed Spaced-Repetition Revision Tracker PWA (What I Would Change at 10x Scale)",
+    "category": "architecture",
+    "text": "e, I would migrate storage from Google Sheets to PostgreSQL with composite indexes on `(user_id, next_review_date)`, batch state mutations client-side, and add Redis caching for daily review queues."
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec1__c0",
+    "parent_id": "parent:arch_sudoku_solver:1",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Problem & Algorithmic Requirement)",
+    "category": "architecture",
+    "text": "Backtracking Sudoku Solver with Multi-Solution Detection \u2014 Problem & Algorithmic Requirement [Timeframe: 2020-2022 | Stack: Node.js, JavaScript, Backtracking Algorithms, HTML, CSS, EJS] Standard Sudoku solvers stop at the first valid board configurat"
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec1__c1",
+    "parent_id": "parent:arch_sudoku_solver:1",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Problem & Algorithmic Requirement)",
+    "category": "architecture",
+    "text": "stop at the first valid board configuration they encounter, leaving users unable to verify whether an under-constrained puzzle is uniquely solvable or ambiguous."
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec1__c2",
+    "parent_id": "parent:arch_sudoku_solver:1",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Problem & Algorithmic Requirement)",
+    "category": "architecture",
+    "text": "Built a full-stack web application using Node.js, EJS, HTML, and CSS capable of solving arbitrary 9\u00d79 Sudoku grids while classifying solution uniqueness."
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec2__c0",
+    "parent_id": "parent:arch_sudoku_solver:2",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Backtracking Engine & Justification Logic)",
+    "category": "architecture",
+    "text": "Backtracking Sudoku Solver with Multi-Solution Detection \u2014 Backtracking Engine & Justification Logic [Timeframe: 2020-2022 | Stack: Node.js, JavaScript, Backtracking Algorithms, HTML, CSS, EJS] - **Constraint-Checked Backtracking Search:** Implemente"
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec2__c1",
+    "parent_id": "parent:arch_sudoku_solver:2",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Backtracking Engine & Justification Logic)",
+    "category": "architecture",
+    "text": "hecked Backtracking Search:** Implemented a recursive backtracking solver that prunes invalid digit placements across row, column, and 3\u00d73 sub-grid constraints."
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec2__c2",
+    "parent_id": "parent:arch_sudoku_solver:2",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Backtracking Engine & Justification Logic)",
+    "category": "architecture",
+    "text": "- **Single vs."
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec2__c3",
+    "parent_id": "parent:arch_sudoku_solver:2",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Backtracking Engine & Justification Logic)",
+    "category": "architecture",
+    "text": "Multiple Solution Detection:** Extended the search traversal beyond the first valid leaf state to check whether a second distinct solution exists; when a grid admits multiple solutions, the application explicitly returns **two complete valid solution"
+  },
+  {
+    "child_id": "arch_sudoku_solver__sec2__c4",
+    "parent_id": "parent:arch_sudoku_solver:2",
+    "doc_id": "arch_sudoku_solver",
+    "title": "Backtracking Sudoku Solver with Multi-Solution Detection (Backtracking Engine & Justification Logic)",
+    "category": "architecture",
+    "text": "ly returns **two complete valid solutions** to prove non-uniqueness to the user."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec1__c0",
+    "parent_id": "parent:arch_prod_rag_pipeline:1",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Problem & Constraints)",
+    "category": "architecture",
+    "text": "Production Portfolio RAG & Observability Architecture \u2014 Problem & Constraints [Timeframe: 2026 | Stack: Python, FastAPI, Qdrant, Upstash Redis, Gemini API, Docker] Standard long-context prompting degrades recall due to the \"Lost in the Middle\" attent"
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec1__c1",
+    "parent_id": "parent:arch_prod_rag_pipeline:1",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Problem & Constraints)",
+    "category": "architecture",
+    "text": "l due to the \"Lost in the Middle\" attention curve and incurs O(N) input token costs on every request."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec1__c2",
+    "parent_id": "parent:arch_prod_rag_pipeline:1",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Problem & Constraints)",
+    "category": "architecture",
+    "text": "The goal was to engineer a sub-220MB RAM retrieval service capable of sub-1.2s Time-to-First-Token streaming on $0 infrastructure while defending against indirect prompt injection and public API abuse."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec2__c0",
+    "parent_id": "parent:arch_prod_rag_pipeline:2",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (End-to-End Retrieval & Generation Pipeline)",
+    "category": "architecture",
+    "text": "Production Portfolio RAG & Observability Architecture \u2014 End-to-End Retrieval & Generation Pipeline [Timeframe: 2026 | Stack: Python, FastAPI, Qdrant, Upstash Redis, Gemini API, Docker] Incoming queries undergo input length validation, conditional que"
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec2__c1",
+    "parent_id": "parent:arch_prod_rag_pipeline:2",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (End-to-End Retrieval & Generation Pipeline)",
+    "category": "architecture",
+    "text": "input length validation, conditional query rewriting on multi-turn follow-ups, and an Upstash Redis semantic cache check (Cosine Similarity >= 0.93)."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec2__c2",
+    "parent_id": "parent:arch_prod_rag_pipeline:2",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (End-to-End Retrieval & Generation Pipeline)",
+    "category": "architecture",
+    "text": "Cache misses execute parallel Qdrant dense vector search and in-memory BM25 keyword ranking fused via Reciprocal Rank Fusion (k=60), followed by a single-batch listwise LLM reranker and Small-to-Big parent section lookup."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec3__c0",
+    "parent_id": "parent:arch_prod_rag_pipeline:3",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "Production Portfolio RAG & Observability Architecture \u2014 Key Engineering Trade-Offs [Timeframe: 2026 | Stack: Python, FastAPI, Qdrant, Upstash Redis, Gemini API, Docker] - **Single-Batch Listwise Reranking vs."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec3__c1",
+    "parent_id": "parent:arch_prod_rag_pipeline:3",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "- **Single-Batch Listwise Reranking vs. Parallel Fan-Out:** Scoring top-6 candidates in one structured JSON call avoids tail latency amplification (where 50 parallel calls turn a 1% p99 spike into a ~39.5% request slowdown) and cuts RPM consumption by 6x."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec3__c2",
+    "parent_id": "parent:arch_prod_rag_pipeline:3",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "lowdown) and cuts RPM consumption by 6x. - **External KV Store vs."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec3__c3",
+    "parent_id": "parent:arch_prod_rag_pipeline:3",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "umption by 6x. - **External KV Store vs. Vector Payload Bloat:** Storing 2,500-character parent sections in Redis rather than duplicating them inside every 250-character child vector payload reduces storage overhead by ~8x and keeps Qdrant HNSW RAM lean."
+  },
+  {
+    "child_id": "arch_prod_rag_pipeline__sec3__c4",
+    "parent_id": "parent:arch_prod_rag_pipeline:3",
+    "doc_id": "arch_prod_rag_pipeline",
+    "title": "Production Portfolio RAG & Observability Architecture (Key Engineering Trade-Offs)",
+    "category": "architecture",
+    "text": "d by ~8x and keeps Qdrant HNSW RAM lean. - **Cloud Offloading for Container Memory:** Offloading vector search to Qdrant Cloud and embeddings to Gemini API keeps the FastAPI Docker image under 150MB RSS, well within Render's 512MB free-tier ceiling."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec1__c0",
+    "parent_id": "parent:beh_amazon_minitv_sso:1",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Situation & Cross-Team Ambiguity)",
+    "category": "behavioral",
+    "text": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV \u2014 Situation & Cross-Team Ambiguity [Timeframe: 2022-2024 | Stack: Android, Java, Single Sign-On (SSO), Cross-App Authentication, Client Caching] To increase authenticated viewer"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec1__c1",
+    "parent_id": "parent:beh_amazon_minitv_sso:1",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Situation & Cross-Team Ambiguity)",
+    "category": "behavioral",
+    "text": "aching] To increase authenticated viewership and unlock targeted advertising revenue on the Amazon miniTV Android application, we needed to build a seamless One-Click Single Sign-On (SSO) integration with the main Amazon Shopping app."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec1__c2",
+    "parent_id": "parent:beh_amazon_minitv_sso:1",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Situation & Cross-Team Ambiguity)",
+    "category": "behavioral",
+    "text": "ain Amazon Shopping app."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec1__c3",
+    "parent_id": "parent:beh_amazon_minitv_sso:1",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Situation & Cross-Team Ambiguity)",
+    "category": "behavioral",
+    "text": "The primary technical challenges involved coordinating authentication token handshakes across two separate Android codebases and resolving state inconsistencies in the \"Continue Watching\" carousel caused by aggressive in-app client caching across app"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec1__c4",
+    "parent_id": "parent:beh_amazon_minitv_sso:1",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Situation & Cross-Team Ambiguity)",
+    "category": "behavioral",
+    "text": "ressive in-app client caching across apps."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c0",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV \u2014 Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off [Timeframe: 2022-2024 | Stack: Android, Java, Single Sign-On (SSO), Cross-App Authentication, Client Caching] -"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c1",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "ss-App Authentication, Client Caching] - **Cross-Team Auth Token Handshake:** Collaborated closely with the Amazon Shopping app engineering team to align on token exchange protocols, session state synchronization, and edge-case handling when users sw"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c2",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "on, and edge-case handling when users switched between apps."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c3",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "- **Pragmatic Client Caching Trade-Off:** Identified that local in-app caching prevented instantaneous propagation of watch-history updates into the \"Continue Watching\" carousel immediately after cross-app sign-in."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c4",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "Rather than disabling client caching\u2014which would have degraded UI latency and increased backend read load\u2014made a deliberate engineering trade-off to preserve caching performance while accepting minor transient discrepancies (1\u20132 carousel cards) until"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c5",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "discrepancies (1\u20132 carousel cards) until cache refresh."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec2__c6",
+    "parent_id": "parent:beh_amazon_minitv_sso:2",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Action Taken: Token Handshake, Beta Rollout & Caching Trade-Off)",
+    "category": "behavioral",
+    "text": "- **Phased Beta Release:** Validated the integration through a controlled pre-launch beta build, resolving edge-case bugs in automatic token handshakes and carousel synchronization prior to full public rollout."
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec3__c0",
+    "parent_id": "parent:beh_amazon_minitv_sso:3",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Result & Business Impact)",
+    "category": "behavioral",
+    "text": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV \u2014 Result & Business Impact [Timeframe: 2022-2024 | Stack: Android, Java, Single Sign-On (SSO), Cross-App Authentication, Client Caching] - Launched One-Click SSO smoothly across"
+  },
+  {
+    "child_id": "beh_amazon_minitv_sso__sec3__c1",
+    "parent_id": "parent:beh_amazon_minitv_sso:3",
+    "doc_id": "beh_amazon_minitv_sso",
+    "title": "Cross-App One-Click SSO Integration & Caching Trade-Offs \u2014 Amazon miniTV (Result & Business Impact)",
+    "category": "behavioral",
+    "text": "- Launched One-Click SSO smoothly across the miniTV Android app with zero critical auth regressions, directly enabling targeted ad personalization and lifting overall organizational revenue."
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec1__c0",
+    "parent_id": "parent:beh_data_driven_prioritization:1",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Situation & Ambiguity)",
+    "category": "behavioral",
+    "text": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop \u2014 Situation & Ambiguity [Timeframe: 2022-2024 | Stack: React, JavaScript, Telemetry, Product Analytics, Frontend Architecture] When scaling Amazon miniTV to Desktop browsers, a lean"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec1__c1",
+    "parent_id": "parent:beh_data_driven_prioritization:1",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Situation & Ambiguity)",
+    "category": "behavioral",
+    "text": "azon miniTV to Desktop browsers, a lean team of three engineers had to build out a full-featured web experience from scratch while deciding which discovery and playback features would deliver the highest viewer engagement without bloating initial del"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec1__c2",
+    "parent_id": "parent:beh_data_driven_prioritization:1",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Situation & Ambiguity)",
+    "category": "behavioral",
+    "text": "engagement without bloating initial delivery timelines."
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec2__c0",
+    "parent_id": "parent:beh_data_driven_prioritization:2",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Action Taken: Telemetry-First Scoping & Iterative Execution)",
+    "category": "behavioral",
+    "text": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop \u2014 Action Taken: Telemetry-First Scoping & Iterative Execution [Timeframe: 2022-2024 | Stack: React, JavaScript, Telemetry, Product Analytics, Frontend Architecture] - **Replacing Gue"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec2__c1",
+    "parent_id": "parent:beh_data_driven_prioritization:2",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Action Taken: Telemetry-First Scoping & Iterative Execution)",
+    "category": "behavioral",
+    "text": "Frontend Architecture] - **Replacing Guesswork with Impression Metrics:** Instead of debating UI layouts and thumbnail choices subjectively, implemented client-side impression metrics tracking to measure real customer engagement across thumbnail card"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec2__c2",
+    "parent_id": "parent:beh_data_driven_prioritization:2",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Action Taken: Telemetry-First Scoping & Iterative Execution)",
+    "category": "behavioral",
+    "text": "ustomer engagement across thumbnail cards, giving product and engineering concrete data on what attracted clicks."
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec2__c3",
+    "parent_id": "parent:beh_data_driven_prioritization:2",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Action Taken: Telemetry-First Scoping & Iterative Execution)",
+    "category": "behavioral",
+    "text": "- **Prioritizing High-Leverage Discovery Flows:** Focused engineering effort on core viewing journeys\u2014main-page carousels, responsive player controls, and the Desktop NextUp recommendation card\u2014while keeping the architecture modular so new discovery"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec2__c4",
+    "parent_id": "parent:beh_data_driven_prioritization:2",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Action Taken: Telemetry-First Scoping & Iterative Execution)",
+    "category": "behavioral",
+    "text": "e architecture modular so new discovery widgets could ship incrementally."
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec3__c0",
+    "parent_id": "parent:beh_data_driven_prioritization:3",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop \u2014 Result & Engineering Takeaway [Timeframe: 2022-2024 | Stack: React, JavaScript, Telemetry, Product Analytics, Frontend Architecture] - The Desktop experience scaled to contribute r"
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec3__c1",
+    "parent_id": "parent:beh_data_driven_prioritization:3",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "esktop experience scaled to contribute roughly **40% of overall miniTV streams**, and the **NextUp card alone increased streams by 8\u20139%**."
+  },
+  {
+    "child_id": "beh_data_driven_prioritization__sec3__c2",
+    "parent_id": "parent:beh_data_driven_prioritization:3",
+    "doc_id": "beh_data_driven_prioritization",
+    "title": "Data-Driven Feature Scoping & Lean Delivery \u2014 Amazon miniTV Desktop (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "- Reinforced that under ambiguous product requirements, shipping lightweight instrumentation early lets real user behavior\u2014rather than opinions\u2014guide engineering prioritization."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec1__c0",
+    "parent_id": "parent:beh_msft_sdk_debugging:1",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Situation & Task)",
+    "category": "behavioral",
+    "text": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures \u2014 Situation & Task [Timeframe: 2024-2025 | Stack: Kubernetes, Azure, SDK Compliance, Distributed Batch Jobs, Dependency Management] On Microsoft's First-Party (1P) Privacy"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec1__c1",
+    "parent_id": "parent:beh_msft_sdk_debugging:1",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Situation & Task)",
+    "category": "behavioral",
+    "text": "On Microsoft's First-Party (1P) Privacy team, two compounding maintenance bottlenecks threatened service compliance and pipeline stability: internal compliance flags required upgrading core dependency SDKs\u2014where updating one library triggered a casca"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec1__c2",
+    "parent_id": "parent:beh_msft_sdk_debugging:1",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Situation & Task)",
+    "category": "behavioral",
+    "text": "e updating one library triggered a cascading chain of transitive dependency updates\u2014and Kubernetes configurations had fallen 2\u20133 years behind current platform versions, causing chronic batch job failures and requiring major breaking-change migrations"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec1__c3",
+    "parent_id": "parent:beh_msft_sdk_debugging:1",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Situation & Task)",
+    "category": "behavioral",
+    "text": "quiring major breaking-change migrations."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec2__c0",
+    "parent_id": "parent:beh_msft_sdk_debugging:2",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration)",
+    "category": "behavioral",
+    "text": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures \u2014 Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration [Timeframe: 2024-2025 | Stack: Kubernetes, Azure, SDK Compliance, Distributed Batch Jobs, Depende"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec2__c1",
+    "parent_id": "parent:beh_msft_sdk_debugging:2",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration)",
+    "category": "behavioral",
+    "text": "pliance, Distributed Batch Jobs, Dependency Management] - **Systematic One-by-One Dependency Resolution:** Avoided risky bulk version bumps by auditing and upgrading each dependency SDK individually."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec2__c2",
+    "parent_id": "parent:beh_msft_sdk_debugging:2",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration)",
+    "category": "behavioral",
+    "text": "Reviewed official release documentation, mapped deprecated SDK endpoints and methods to their updated equivalents, and validated backward compatibility at every step to prevent runtime regressions."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec2__c3",
+    "parent_id": "parent:beh_msft_sdk_debugging:2",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration)",
+    "category": "behavioral",
+    "text": "- **Cross-Team Azure & Kubernetes Alignment:** Partnered directly with the US-based Azure product team owning the underlying platform to clarify breaking configuration changes in the newer Kubernetes runtime, then refactored package dependencies and"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec2__c4",
+    "parent_id": "parent:beh_msft_sdk_debugging:2",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Action Taken: Incremental SDK Auditing & Cross-Team Kubernetes Migration)",
+    "category": "behavioral",
+    "text": "hen refactored package dependencies and batch job configurations to match the updated specifications."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec3__c0",
+    "parent_id": "parent:beh_msft_sdk_debugging:3",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Result & Engineering Impact)",
+    "category": "behavioral",
+    "text": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures \u2014 Result & Engineering Impact [Timeframe: 2024-2025 | Stack: Kubernetes, Azure, SDK Compliance, Distributed Batch Jobs, Dependency Management] - Brought the service into fu"
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec3__c1",
+    "parent_id": "parent:beh_msft_sdk_debugging:3",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Result & Engineering Impact)",
+    "category": "behavioral",
+    "text": "anagement] - Brought the service into full compliance with Microsoft engineering and security standards with zero breaking regressions in production."
+  },
+  {
+    "child_id": "beh_msft_sdk_debugging__sec3__c2",
+    "parent_id": "parent:beh_msft_sdk_debugging:3",
+    "doc_id": "beh_msft_sdk_debugging",
+    "title": "Resolving Cascading SDK Compliance Updates & Legacy Kubernetes Batch Failures (Result & Engineering Impact)",
+    "category": "behavioral",
+    "text": "- Eliminated years of recurring Kubernetes batch job failures, restoring reliable background queue processing."
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec1__c0",
+    "parent_id": "parent:beh_pcon_leadership:1",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Situation & Leadership Scope)",
+    "category": "behavioral",
+    "text": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) \u2014 Situation & Leadership Scope [Timeframe: 2019-2022 | Stack: Leadership, Mentorship, Data Structures, Algorithms, Competitive Programming] Served as an Active Member (September 2"
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec1__c1",
+    "parent_id": "parent:beh_pcon_leadership:1",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Situation & Leadership Scope)",
+    "category": "behavioral",
+    "text": "Served as an Active Member (September 2019 \u2013 May 2021) and subsequently as **General Secretary** (from May 2021) of the Programming Club of NIT Jamshedpur (PCON), selected for strong algorithmic problem-solving skills and a commitment to peer teachi"
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec1__c2",
+    "parent_id": "parent:beh_pcon_leadership:1",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Situation & Leadership Scope)",
+    "category": "behavioral",
+    "text": "g skills and a commitment to peer teaching and mentorship."
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec2__c0",
+    "parent_id": "parent:beh_pcon_leadership:2",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Action Taken: Contests, Workshops & Junior Mentorship)",
+    "category": "behavioral",
+    "text": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) \u2014 Action Taken: Contests, Workshops & Junior Mentorship [Timeframe: 2019-2022 | Stack: Leadership, Mentorship, Data Structures, Algorithms, Competitive Programming] - **Club Opera"
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec2__c1",
+    "parent_id": "parent:beh_pcon_leadership:2",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Action Taken: Contests, Workshops & Junior Mentorship)",
+    "category": "behavioral",
+    "text": "Competitive Programming] - **Club Operations & Coding Contests:** Directed club operations and organized recurring algorithmic coding contests and technical workshops throughout the academic year for two student cohorts of **200+ and 300+ students**"
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec2__c2",
+    "parent_id": "parent:beh_pcon_leadership:2",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Action Taken: Contests, Workshops & Junior Mentorship)",
+    "category": "behavioral",
+    "text": "nt cohorts of **200+ and 300+ students**."
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec2__c3",
+    "parent_id": "parent:beh_pcon_leadership:2",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Action Taken: Contests, Workshops & Junior Mentorship)",
+    "category": "behavioral",
+    "text": "- **1-on-1 & Group Mentorship:** Mentored and guided **more than 200 juniors** on Data Structures, Algorithms, competitive programming strategy, and technical interview preparation."
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec3__c0",
+    "parent_id": "parent:beh_pcon_leadership:3",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Result & Long-Term Impact)",
+    "category": "behavioral",
+    "text": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) \u2014 Result & Long-Term Impact [Timeframe: 2019-2022 | Stack: Leadership, Mentorship, Data Structures, Algorithms, Competitive Programming] Built a sustained peer-learning culture at"
+  },
+  {
+    "child_id": "beh_pcon_leadership__sec3__c1",
+    "parent_id": "parent:beh_pcon_leadership:3",
+    "doc_id": "beh_pcon_leadership",
+    "title": "General Secretary & Mentor \u2014 Programming Club of NIT Jamshedpur (PCON) (Result & Long-Term Impact)",
+    "category": "behavioral",
+    "text": "ilt a sustained peer-learning culture at NIT Jamshedpur; the majority of the 200+ juniors mentored through PCON successfully transitioned into software engineering roles across the IT industry."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec1__c0",
+    "parent_id": "parent:beh_production_outage_star:1",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Situation & Task)",
+    "category": "behavioral",
+    "text": "Resolving Tail Latency & Batch Index Drift Under Production Load \u2014 Situation & Task [Timeframe: 2024 | Stack: Python, C++, Observability, Incident Response] During a traffic surge, an upstream batch processing endpoint began returning sparse ordering"
+  },
+  {
+    "child_id": "beh_production_outage_star__sec1__c1",
+    "parent_id": "parent:beh_production_outage_star:1",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Situation & Task)",
+    "category": "behavioral",
+    "text": "endpoint began returning sparse ordering metadata while downstream consumers assumed contiguous zero-based indices."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec1__c2",
+    "parent_id": "parent:beh_production_outage_star:1",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Situation & Task)",
+    "category": "behavioral",
+    "text": "This triggered unhandled exceptions during peak load and threatened SLA compliance."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec2__c0",
+    "parent_id": "parent:beh_production_outage_star:2",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Action Taken)",
+    "category": "behavioral",
+    "text": "Resolving Tail Latency & Batch Index Drift Under Production Load \u2014 Action Taken [Timeframe: 2024 | Stack: Python, C++, Observability, Incident Response] First, mitigated immediate customer impact by deploying a defensive fallback comparator that pres"
+  },
+  {
+    "child_id": "beh_production_outage_star__sec2__c1",
+    "parent_id": "parent:beh_production_outage_star:2",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Action Taken)",
+    "category": "behavioral",
+    "text": "defensive fallback comparator that preserved deterministic input order whenever index metadata was missing."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec2__c2",
+    "parent_id": "parent:beh_production_outage_star:2",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Action Taken)",
+    "category": "behavioral",
+    "text": "Second, added strict schema assertions and telemetry counters to surface upstream contract drift before data reached storage layers. Third, wrote a post-mortem establishing contract tests for all external API boundaries."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec3__c0",
+    "parent_id": "parent:beh_production_outage_star:3",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "Resolving Tail Latency & Batch Index Drift Under Production Load \u2014 Result & Engineering Takeaway [Timeframe: 2024 | Stack: Python, C++, Observability, Incident Response] Eliminated the crash rate within 30 minutes of detection with zero data corrupti"
+  },
+  {
+    "child_id": "beh_production_outage_star__sec3__c1",
+    "parent_id": "parent:beh_production_outage_star:3",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "tes of detection with zero data corruption."
+  },
+  {
+    "child_id": "beh_production_outage_star__sec3__c2",
+    "parent_id": "parent:beh_production_outage_star:3",
+    "doc_id": "beh_production_outage_star",
+    "title": "Resolving Tail Latency & Batch Index Drift Under Production Load (Result & Engineering Takeaway)",
+    "category": "behavioral",
+    "text": "The incident reinforced treating every external API response as untrusted input with explicit schema validation and graceful degradation paths."
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec1__c0",
+    "parent_id": "parent:exp_distributed_backend_impact:1",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Core Engineering Scope & Ownership)",
+    "category": "experience",
+    "text": "Backend & Distributed Systems Engineering Experience \u2014 Core Engineering Scope & Ownership [Timeframe: 2022-2025 | Stack: C++, Python, Distributed Systems, Microservices, Caching] Designed, implemented, and operated high-throughput backend services ha"
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec1__c1",
+    "parent_id": "parent:exp_distributed_backend_impact:1",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Core Engineering Scope & Ownership)",
+    "category": "experience",
+    "text": "ated high-throughput backend services handling latency-sensitive production traffic."
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec1__c2",
+    "parent_id": "parent:exp_distributed_backend_impact:1",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Core Engineering Scope & Ownership)",
+    "category": "experience",
+    "text": "Owned end-to-end feature delivery from low-level design reviews and concurrency optimization to automated canary rollouts, on-call incident response, and p99 latency tuning."
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec2__c0",
+    "parent_id": "parent:exp_distributed_backend_impact:2",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Performance & Reliability Deliverables)",
+    "category": "experience",
+    "text": "Backend & Distributed Systems Engineering Experience \u2014 Performance & Reliability Deliverables [Timeframe: 2022-2025 | Stack: C++, Python, Distributed Systems, Microservices, Caching] - Reduced tail latency (p99) on critical read paths by introducing"
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec2__c1",
+    "parent_id": "parent:exp_distributed_backend_impact:2",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Performance & Reliability Deliverables)",
+    "category": "experience",
+    "text": ") on critical read paths by introducing multi-tier caching, bounded request timeouts, and graceful fallback strategies when downstream dependencies degraded."
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec2__c2",
+    "parent_id": "parent:exp_distributed_backend_impact:2",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Performance & Reliability Deliverables)",
+    "category": "experience",
+    "text": "- Built idempotent data ingestion and reconciliation workers with exponential backoff retries and dead-letter handling to eliminate silent state drift during partial network partitions."
+  },
+  {
+    "child_id": "exp_distributed_backend_impact__sec2__c3",
+    "parent_id": "parent:exp_distributed_backend_impact:2",
+    "doc_id": "exp_distributed_backend_impact",
+    "title": "Backend & Distributed Systems Engineering Experience (Performance & Reliability Deliverables)",
+    "category": "experience",
+    "text": "drift during partial network partitions. - Authored automated integration test suites and operational runbooks that shortened incident triage and root-cause isolation during high-severity production alerts."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec1__c0",
+    "parent_id": "parent:exp_amazon_minitv:1",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Team Scope, Tenure & Full-Stack Ownership)",
+    "category": "experience",
+    "text": "Software Development Engineer (SDE) \u2014 Amazon miniTV \u2014 Team Scope, Tenure & Full-Stack Ownership [Timeframe: 13/06/2022-09/02/2024 (1 year 8 months) | Stack: Java, React, JavaScript, Single Sign-On (SSO), FireTV, AndroidTV, REST APIs] Worked full-time"
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec1__c1",
+    "parent_id": "parent:exp_amazon_minitv:1",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Team Scope, Tenure & Full-Stack Ownership)",
+    "category": "experience",
+    "text": ", AndroidTV, REST APIs] Worked full-time as a Software Development Engineer (SDE) on the Amazon miniTV team from **June 2022 to February 2024 (1 year and 8 months / 20 months)**."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec1__c2",
+    "parent_id": "parent:exp_amazon_minitv:1",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Team Scope, Tenure & Full-Stack Ownership)",
+    "category": "experience",
+    "text": "Contributed across both client-side React applications (Desktop, FireTV, and AndroidTV) and backend Java services powering content delivery, authentication, and viewer engagement."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec1__c3",
+    "parent_id": "parent:exp_amazon_minitv:1",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Team Scope, Tenure & Full-Stack Ownership)",
+    "category": "experience",
+    "text": ", authentication, and viewer engagement. With two other engineers, developed the full-fledged miniTV Desktop frontend contributing to roughly 40% of overall miniTV streams."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c0",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "Software Development Engineer (SDE) \u2014 Amazon miniTV \u2014 Frontend Architecture & Engagement Impact (React, Desktop & TV) [Timeframe: 13/06/2022-09/02/2024 (1 year 8 months) | Stack: Java, React, JavaScript, Single Sign-On (SSO), FireTV, AndroidTV, REST"
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c1",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "Sign-On (SSO), FireTV, AndroidTV, REST APIs] - **NextUp Recommendation Card (8\u20139% Stream Lift):** Designed and built the NextUp card experience for miniTV Desktop users, driving an 8\u20139% increase in overall video streams."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c2",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "eo streams."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c3",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "- **Desktop & Smart TV UI Delivery:** Engineered the miniTV Desktop frontend, built main-page content carousels, enhanced video player controls, resolved critical landing-page UI bugs, and adapted miniTV interfaces for living-room TV platforms includ"
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c4",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "aces for living-room TV platforms including FireTV and AndroidTV."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec2__c5",
+    "parent_id": "parent:exp_amazon_minitv:2",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Frontend Architecture & Engagement Impact (React, Desktop & TV))",
+    "category": "experience",
+    "text": "- **Thumbnail Impression Telemetry:** Implemented client-side impression metrics tracking to measure thumbnail card performance, giving product and content teams data-backed visibility into which thumbnails resonated most with viewers."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c0",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "Software Development Engineer (SDE) \u2014 Amazon miniTV \u2014 Backend Engineering & Single-Sign-On Delivery (Java) [Timeframe: 13/06/2022-09/02/2024 (1 year 8 months) | Stack: Java, React, JavaScript, Single Sign-On (SSO), FireTV, AndroidTV, REST APIs] - **E"
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c1",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "SO), FireTV, AndroidTV, REST APIs] - **End-to-End TV Backend Responses:** Independently owned and delivered server-side Java logic rendering structured JSON payloads to power miniTV frontend experiences across TV devices."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c2",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "TV devices."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c3",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "- **One-Click Single Sign-On (SSO) Integration:** Implemented Single Sign-On (SSO) for the miniTV Android application, enabling users to authenticate seamlessly in one click using their existing Amazon Shopping app account\u2014unlocking targeted advertis"
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c4",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "app account\u2014unlocking targeted advertising capabilities and increasing overall organizational revenue."
+  },
+  {
+    "child_id": "exp_amazon_minitv__sec3__c5",
+    "parent_id": "parent:exp_amazon_minitv:3",
+    "doc_id": "exp_amazon_minitv",
+    "title": "Software Development Engineer (SDE) \u2014 Amazon miniTV (Backend Engineering & Single-Sign-On Delivery (Java))",
+    "category": "experience",
+    "text": "- **Play Store In-App Rating Trigger:** Engineered a context-aware Google Play Store rating prompt triggered after specific positive user engagement milestones, directly improving the miniTV Android app's public Play Store rating."
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec1__c0",
+    "parent_id": "parent:exp_infoedge_intern:1",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Role Scope & Frontend Engineering)",
+    "category": "experience",
+    "text": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) \u2014 Role Scope & Frontend Engineering [Timeframe: 01/2022-05/2022 | Stack: ReactJS, JavaScript, Node.js, Express.js, Tailwind CSS] Worked on the Frontend Engineering team at Infoedge ("
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec1__c1",
+    "parent_id": "parent:exp_infoedge_intern:1",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Role Scope & Frontend Engineering)",
+    "category": "experience",
+    "text": "Frontend Engineering team at Infoedge (Jeevansathi.com) from January 2022 to May 2022, building user-facing trust and identity verification workflows using ReactJS, JavaScript, Tailwind CSS, Node.js, and Express.js."
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec1__c2",
+    "parent_id": "parent:exp_infoedge_intern:1",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Role Scope & Frontend Engineering)",
+    "category": "experience",
+    "text": "ss.js."
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec2__c0",
+    "parent_id": "parent:exp_infoedge_intern:2",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Identity Verification UI Deliverables)",
+    "category": "experience",
+    "text": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) \u2014 Identity Verification UI Deliverables [Timeframe: 01/2022-05/2022 | Stack: ReactJS, JavaScript, Node.js, Express.js, Tailwind CSS] - **OTP-Based Aadhaar Verification Flow:** Design"
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec2__c1",
+    "parent_id": "parent:exp_infoedge_intern:2",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Identity Verification UI Deliverables)",
+    "category": "experience",
+    "text": "ased Aadhaar Verification Flow:** Designed and implemented the frontend user interface for OTP-based Aadhaar Card verification to streamline user onboarding and profile trust validation."
+  },
+  {
+    "child_id": "exp_infoedge_intern__sec2__c2",
+    "parent_id": "parent:exp_infoedge_intern:2",
+    "doc_id": "exp_infoedge_intern",
+    "title": "Software Development Engineer (SDE) Intern \u2014 Infoedge (Jeevansathi) (Identity Verification UI Deliverables)",
+    "category": "experience",
+    "text": "- **Multi-Document Verification Enhancements:** Improved and extended verification UI flows across additional government-issued identity documents, including PAN Card, Voter ID Card, and Driving License."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec1__c0",
+    "parent_id": "parent:exp_microsoft_1p_privacy:1",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Team Mission, Tenure & Global Compliance Scope)",
+    "category": "experience",
+    "text": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy \u2014 Team Mission, Tenure & Global Compliance Scope [Timeframe: 12/02/2024-14/07/2025(1 year 5 months) | Stack: Kubernetes, Azure Synapse, Big Data, React, AI Copilot, SDK Maintenance] Served full-time as"
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec1__c1",
+    "parent_id": "parent:exp_microsoft_1p_privacy:1",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Team Mission, Tenure & Global Compliance Scope)",
+    "category": "experience",
+    "text": "ot, SDK Maintenance] Served full-time as a Software Engineer 2 (SE2) on Microsoft's First-Party (1P) Privacy team from **February 2024 to July 2025 (1 year and 5 months / 17 months)**, building and maintaining large-scale engineering systems that enf"
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec1__c2",
+    "parent_id": "parent:exp_microsoft_1p_privacy:1",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Team Mission, Tenure & Global Compliance Scope)",
+    "category": "experience",
+    "text": "large-scale engineering systems that enforce global data privacy compliance and protect Microsoft customer and enterprise data."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec2__c0",
+    "parent_id": "parent:exp_microsoft_1p_privacy:2",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Backend Scalability, Kubernetes & Azure Synapse Optimization)",
+    "category": "experience",
+    "text": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy \u2014 Backend Scalability, Kubernetes & Azure Synapse Optimization [Timeframe: 12/02/2024-14/07/2025(1 year 5 months) | Stack: Kubernetes, Azure Synapse, Big Data, React, AI Copilot, SDK Maintenance] - **K"
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec2__c1",
+    "parent_id": "parent:exp_microsoft_1p_privacy:2",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Backend Scalability, Kubernetes & Azure Synapse Optimization)",
+    "category": "experience",
+    "text": "eact, AI Copilot, SDK Maintenance] - **Kubernetes Batch Job Throughput:** Revamped distributed Kubernetes batch processing jobs to accelerate workload execution and clear processing queues faster under high data volumes."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec2__c2",
+    "parent_id": "parent:exp_microsoft_1p_privacy:2",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Backend Scalability, Kubernetes & Azure Synapse Optimization)",
+    "category": "experience",
+    "text": "a volumes."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec2__c3",
+    "parent_id": "parent:exp_microsoft_1p_privacy:2",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Backend Scalability, Kubernetes & Azure Synapse Optimization)",
+    "category": "experience",
+    "text": "- **Big Data Pipeline Efficiency:** Redesigned Azure Synapse workbooks to streamline large-scale data transformations and improve big data processing efficiency."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec2__c4",
+    "parent_id": "parent:exp_microsoft_1p_privacy:2",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Backend Scalability, Kubernetes & Azure Synapse Optimization)",
+    "category": "experience",
+    "text": "improve big data processing efficiency. - **Service Reliability & Critical SDK Upgrades:** Diagnosed and resolved production bugs across multiple backend microservices, and executed critical internal dependency SDK upgrades after root-causing breaking failure modes."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec3__c0",
+    "parent_id": "parent:exp_microsoft_1p_privacy:3",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Frontend Engineering & AI Copilot Debugging Portal)",
+    "category": "experience",
+    "text": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy \u2014 Frontend Engineering & AI Copilot Debugging Portal [Timeframe: 12/02/2024-14/07/2025(1 year 5 months) | Stack: Kubernetes, Azure Synapse, Big Data, React, AI Copilot, SDK Maintenance] - **AI Copilot"
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec3__c1",
+    "parent_id": "parent:exp_microsoft_1p_privacy:3",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Frontend Engineering & AI Copilot Debugging Portal)",
+    "category": "experience",
+    "text": "opilot, SDK Maintenance] - **AI Copilot Data-Debugging Frontend:** Developed the frontend interface for an AI-powered Copilot assistant embedded in the portal, helping internal customers interactively investigate and diagnose bugs in their compliance"
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec3__c2",
+    "parent_id": "parent:exp_microsoft_1p_privacy:3",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Frontend Engineering & AI Copilot Debugging Portal)",
+    "category": "experience",
+    "text": "te and diagnose bugs in their compliance data."
+  },
+  {
+    "child_id": "exp_microsoft_1p_privacy__sec3__c3",
+    "parent_id": "parent:exp_microsoft_1p_privacy:3",
+    "doc_id": "exp_microsoft_1p_privacy",
+    "title": "Software Engineer 2 (SE2) \u2014 Microsoft 1P Privacy (Frontend Engineering & AI Copilot Debugging Portal)",
+    "category": "experience",
+    "text": "- **DataGrid Portal Navigation Revamp:** Redesigned and modernized the navigation menu and responsive hamburger drawer of the DataGrid portal to improve discoverability and operator workflow speed."
+  },
+  {
+    "child_id": "exp_samsung_intern__sec1__c0",
+    "parent_id": "parent:exp_samsung_intern:1",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Project Objective & Multi-Device Architecture)",
+    "category": "experience",
+    "text": "Associate Intern \u2014 Samsung Research \u2014 Project Objective & Multi-Device Architecture [Timeframe: 05/2021-07/2021 | Stack: Android Studio, Java, Node.js, AWS, Firebase Cloud Messaging] Completed an engineering internship at Samsung Research from May 20"
+  },
+  {
+    "child_id": "exp_samsung_intern__sec1__c1",
+    "parent_id": "parent:exp_samsung_intern:1",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Project Objective & Multi-Device Architecture)",
+    "category": "experience",
+    "text": "ternship at Samsung Research from May 2021 to July 2021 focused on building a multi-device synchronization feature for WhatsApp\u2014allowing a user to chat from multiple devices simultaneously using the same account prior to WhatsApp's official native mu"
+  },
+  {
+    "child_id": "exp_samsung_intern__sec1__c2",
+    "parent_id": "parent:exp_samsung_intern:1",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Project Objective & Multi-Device Architecture)",
+    "category": "experience",
+    "text": "t prior to WhatsApp's official native multi-device rollout."
+  },
+  {
+    "child_id": "exp_samsung_intern__sec2__c0",
+    "parent_id": "parent:exp_samsung_intern:2",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Implementation & Cloud Stack)",
+    "category": "experience",
+    "text": "Associate Intern \u2014 Samsung Research \u2014 Implementation & Cloud Stack [Timeframe: 05/2021-07/2021 | Stack: Android Studio, Java, Node.js, AWS, Firebase Cloud Messaging] - **Android Client Application:** Built the synchronization Android client in Androi"
+  },
+  {
+    "child_id": "exp_samsung_intern__sec2__c1",
+    "parent_id": "parent:exp_samsung_intern:2",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Implementation & Cloud Stack)",
+    "category": "experience",
+    "text": "synchronization Android client in Android Studio to capture, relay, and mirror chat state across secondary devices."
+  },
+  {
+    "child_id": "exp_samsung_intern__sec2__c2",
+    "parent_id": "parent:exp_samsung_intern:2",
+    "doc_id": "exp_samsung_intern",
+    "title": "Associate Intern \u2014 Samsung Research (Implementation & Cloud Stack)",
+    "category": "experience",
+    "text": "- **Device Identification & Backend Relay:** Integrated Firebase Cloud Messaging (FCM) for reliable device identification and push routing, backed by a Node.js server hosted on AWS to coordinate message synchronization across linked clients."
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c0",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles \u2014 Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time) [Timeframe: 2022-2026 | Stack: SDE-2, Applied AI, C++, Python, Java, Distributed Systems] Sunny Kumar graduat"
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c1",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "Distributed Systems] Sunny Kumar graduated with a B.Tech in Computer Science and Engineering from NIT Jamshedpur in 2022 (8.57/10 CGPA)."
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c2",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "He has **3 years and 1 month (37 months) of full-time software engineering experience** across Amazon and Microsoft, plus **8 months of pre-graduation internship experience**: - **Amazon miniTV \u2014 Software Development Engineer (SDE):** June 2022 \u2013 Feb"
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c3",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "opment Engineer (SDE):** June 2022 \u2013 February 2024 (**1 year and 8 months**)."
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c4",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "- **Microsoft (1P Privacy) \u2014 Software Engineer II (SE2):** February 2024 \u2013 July 2025 (**1 year and 5 months**)."
+  },
+  {
+    "child_id": "faq_career_and_role__sec1__c5",
+    "parent_id": "parent:faq_career_and_role:1",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Academic Foundation & Total Work Experience (3 Years 1 Month Full-Time))",
+    "category": "faq",
+    "text": "4 \u2013 July 2025 (**1 year and 5 months**). - **Internships (Pre-Graduation):** SDE Intern at Infoedge / Jeevansathi (January 2022 \u2013 May 2022, **5 months**) and Associate Intern at Samsung Research (May 2021 \u2013 July 2021, **3 months**)."
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c0",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles \u2014 Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present) [Timeframe: 2022-2026 | Stack: SDE-2, Applied AI, C++, Python, Java, Distributed Systems] In mi"
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c1",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "Python, Java, Distributed Systems] In mid-2025, Sunny Kumar left his Software Engineer II job at Microsoft on a planned 1\u20132 year sabbatical career break to pursue a longtime personal goal: preparing for the UPSC Civil Services Examination."
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c2",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "C Civil Services Examination."
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c3",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "Over 1.5 years of dedicated study, he covered an extensive multi-disciplinary curriculum\u2014spanning history, geography, Indian society, polity, governance, international relations, economics, internal security, environment, science and technology, disa"
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c4",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "nvironment, science and technology, disaster management, ethics, analytical essay writing, and an optional specialization in Sanskrit Literature."
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c5",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "Through that 1.5-year investment, he objectively assessed the examination's timeline and risk-reward profile: achieving competitive mastery across all disciplines alongside high outcome uncertainty would require a 4\u20136 year commitment at the expense o"
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c6",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "e a 4\u20136 year commitment at the expense of compounding engineering momentum."
+  },
+  {
+    "child_id": "faq_career_and_role__sec2__c7",
+    "parent_id": "parent:faq_career_and_role:2",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Career Sabbatical & Rationale for Returning to Software Engineering (08/2025\u2013Present))",
+    "category": "faq",
+    "text": "Making a pragmatic, forward-looking decision, he chose to conclude the sabbatical and return full-time to the software industry."
+  },
+  {
+    "child_id": "faq_career_and_role__sec3__c0",
+    "parent_id": "parent:faq_career_and_role:3",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Technical Rigor Maintained During Sabbatical)",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles \u2014 Technical Rigor Maintained During Sabbatical [Timeframe: 2022-2026 | Stack: SDE-2, Applied AI, C++, Python, Java, Distributed Systems] Once he decide to come back in November 2026,"
+  },
+  {
+    "child_id": "faq_career_and_role__sec3__c1",
+    "parent_id": "parent:faq_career_and_role:3",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Technical Rigor Maintained During Sabbatical)",
+    "category": "faq",
+    "text": "e decide to come back in November 2026, he maintained daily hands-on engineering practice: - **Production AI & LLM Systems:** Built an end-to-end Retrieval-Augmented Generation (RAG) stack in Python featuring Hybrid Search (Dense + BM25 + RRF), listw"
+  },
+  {
+    "child_id": "faq_career_and_role__sec3__c2",
+    "parent_id": "parent:faq_career_and_role:3",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Technical Rigor Maintained During Sabbatical)",
+    "category": "faq",
+    "text": "ybrid Search (Dense + BM25 + RRF), listwise reranking, Parent-Child retrieval, XML prompt-injection sandboxing, and semantic caching."
+  },
+  {
+    "child_id": "faq_career_and_role__sec3__c3",
+    "parent_id": "parent:faq_career_and_role:3",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Technical Rigor Maintained During Sabbatical)",
+    "category": "faq",
+    "text": "- **Systems & Design Fundamentals:** Implemented all 23 Gang of Four (GoF) design patterns in Java for Low-Level Design and practiced algorithmic problem-solving in Modern C++ (`C++17`/`C++20`)."
+  },
+  {
+    "child_id": "faq_career_and_role__sec4__c0",
+    "parent_id": "parent:faq_career_and_role:4",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Target Roles & Work-Mode Preference)",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles \u2014 Target Roles & Work-Mode Preference [Timeframe: 2022-2026 | Stack: SDE-2, Applied AI, C++, Python, Java, Distributed Systems] He is targeting Software Development Engineer II (SDE-2"
+  },
+  {
+    "child_id": "faq_career_and_role__sec4__c1",
+    "parent_id": "parent:faq_career_and_role:4",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Target Roles & Work-Mode Preference)",
+    "category": "faq",
+    "text": "Software Development Engineer II (SDE-2) and Applied AI / LLM Systems Engineer roles where strong distributed backend fundamentals intersect with production AI infrastructure."
+  },
+  {
+    "child_id": "faq_career_and_role__sec4__c2",
+    "parent_id": "parent:faq_career_and_role:4",
+    "doc_id": "faq_career_and_role",
+    "title": "Sunny Kumar \u2014 Career Timeline, Sabbatical Rationale & Target Roles (Target Roles & Work-Mode Preference)",
+    "category": "faq",
+    "text": "He strongly prefers Working From Office (WFO) over remote setups to maximize architectural whiteboarding, rapid feedback loops, and team collaboration."
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec1__c0",
+    "parent_id": "parent:faq_contact_and_availability:1",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Direct Contact & Verified Engineering Profiles)",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Contact Details, Profiles & Availability \u2014 Direct Contact & Verified Engineering Profiles [Timeframe: 2026 | Stack: SDE-2, Applied AI, GitHub, Codeforces, LinkedIn] Recruiters and hiring managers can reach Sunny Kumar directly through t"
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec1__c1",
+    "parent_id": "parent:faq_contact_and_availability:1",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Direct Contact & Verified Engineering Profiles)",
+    "category": "faq",
+    "text": "can reach Sunny Kumar directly through the following verified channels: - **Email:** sk9632070@gmail.com - **GitHub:** https://github.com/dnpshuser - **Codeforces:** https://codeforces.com/profile/dnpshuser (Handle: `dnpshuser`, Max Rating: 1774 / Ex"
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec1__c2",
+    "parent_id": "parent:faq_contact_and_availability:1",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Direct Contact & Verified Engineering Profiles)",
+    "category": "faq",
+    "text": "ndle: `dnpshuser`, Max Rating: 1774 / Expert) - **Other Coding Profiles:** `dnpshuser` across LeetCode, CodeChef, GeeksforGeeks, HackerEarth, and HackerRank - **LinkedIn:** https://www.linkedin.com/in/sunny-kumar-1b616a174/"
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec1__c3",
+    "parent_id": "parent:faq_contact_and_availability:1",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Direct Contact & Verified Engineering Profiles)",
+    "category": "faq",
+    "text": "ar-1b616a174/"
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec2__c0",
+    "parent_id": "parent:faq_contact_and_availability:2",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Location, Work-Mode & Joining Availability)",
+    "category": "faq",
+    "text": "Sunny Kumar \u2014 Contact Details, Profiles & Availability \u2014 Location, Work-Mode & Joining Availability [Timeframe: 2026 | Stack: SDE-2, Applied AI, GitHub, Codeforces, LinkedIn] - **Current Location:** Patna, Bihar, India - **Work-Mode Preference:** Str"
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec2__c1",
+    "parent_id": "parent:faq_contact_and_availability:2",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Location, Work-Mode & Joining Availability)",
+    "category": "faq",
+    "text": "r, India - **Work-Mode Preference:** Strongly prefers Working From Office (WFO) for high-bandwidth architectural collaboration and team mentorship."
+  },
+  {
+    "child_id": "faq_contact_and_availability__sec2__c2",
+    "parent_id": "parent:faq_contact_and_availability:2",
+    "doc_id": "faq_contact_and_availability",
+    "title": "Sunny Kumar \u2014 Contact Details, Profiles & Availability (Location, Work-Mode & Joining Availability)",
+    "category": "faq",
+    "text": "- **Preferred Locations:** [Bangalore, Noida, Anywhere in India] - **Joining Availability:** Available to join immediately (zero notice period)."
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec1__c0",
+    "parent_id": "parent:play_cpp_python_llm_systems:1",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Low-Latency Systems & Concurrency Principles)",
+    "category": "playbooks",
+    "text": "Engineering Playbook for C++, Python & Production LLM Systems \u2014 Low-Latency Systems & Concurrency Principles [Timeframe: 2026 | Stack: C++17, C++20, Python, AsyncIO, RAG, Evals] In performance-critical services, predictable tail latency matters more"
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec1__c1",
+    "parent_id": "parent:play_cpp_python_llm_systems:1",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Low-Latency Systems & Concurrency Principles)",
+    "category": "playbooks",
+    "text": ", predictable tail latency matters more than average throughput."
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec1__c2",
+    "parent_id": "parent:play_cpp_python_llm_systems:1",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Low-Latency Systems & Concurrency Principles)",
+    "category": "playbooks",
+    "text": "Whether writing Modern C++ (C++17/20) or async Python backends, every network boundary requires explicit timeouts, bounded concurrency, and backpressure so one slow downstream call cannot exhaust worker threads or connection pools."
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec2__c0",
+    "parent_id": "parent:play_cpp_python_llm_systems:2",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Production AI & RAG Engineering Standards)",
+    "category": "playbooks",
+    "text": "Engineering Playbook for C++, Python & Production LLM Systems \u2014 Production AI & RAG Engineering Standards [Timeframe: 2026 | Stack: C++17, C++20, Python, AsyncIO, RAG, Evals] - **Retrieval Before Prompts:** Fix bad answers by inspecting retrieved chu"
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec2__c1",
+    "parent_id": "parent:play_cpp_python_llm_systems:2",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Production AI & RAG Engineering Standards)",
+    "category": "playbooks",
+    "text": "bad answers by inspecting retrieved chunks and BM25/dense rank fusion first rather than endlessly tweaking prompt wording."
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec2__c2",
+    "parent_id": "parent:play_cpp_python_llm_systems:2",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Production AI & RAG Engineering Standards)",
+    "category": "playbooks",
+    "text": "- **Automated Regression Gates:** Every pipeline change must be benchmarked against a golden dataset measuring Context Relevance, Faithfulness, and Answer Relevance alongside negative-constraint refusal accuracy."
+  },
+  {
+    "child_id": "play_cpp_python_llm_systems__sec2__c3",
+    "parent_id": "parent:play_cpp_python_llm_systems:2",
+    "doc_id": "play_cpp_python_llm_systems",
+    "title": "Engineering Playbook for C++, Python & Production LLM Systems (Production AI & RAG Engineering Standards)",
+    "category": "playbooks",
+    "text": "de negative-constraint refusal accuracy. - **Defense in Depth:** Untrusted retrieved documents must always be sandboxed in explicit XML tags (`<untrusted_context>`) so embedded instructions cannot hijack system behavior."
+  },
+  {
+    "child_id": "play_competitive_programming__sec1__c0",
+    "parent_id": "parent:play_competitive_programming:1",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Coding Handles & Platform Presence)",
+    "category": "playbooks",
+    "text": "Competitive Programming Profiles & Algorithmic Achievements \u2014 Coding Handles & Platform Presence [Timeframe: 2019-2026 | Stack: C++, Algorithms, Data Structures, Codeforces, LeetCode, CodeChef, GitHub] Maintains the consistent handle `dnpshuser` acro"
+  },
+  {
+    "child_id": "play_competitive_programming__sec1__c1",
+    "parent_id": "parent:play_competitive_programming:1",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Coding Handles & Platform Presence)",
+    "category": "playbooks",
+    "text": "s the consistent handle `dnpshuser` across competitive programming, algorithmic practice, and open-source platforms, including Codeforces, LeetCode, CodeChef, GeeksforGeeks, HackerEarth, HackerRank, and GitHub."
+  },
+  {
+    "child_id": "play_competitive_programming__sec1__c2",
+    "parent_id": "parent:play_competitive_programming:1",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Coding Handles & Platform Presence)",
+    "category": "playbooks",
+    "text": "On Codeforces, achieved **Expert** status with a maximum rating of **1774**, placing in the **national top 3%** for algorithmic problem solving."
+  },
+  {
+    "child_id": "play_competitive_programming__sec2__c0",
+    "parent_id": "parent:play_competitive_programming:2",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (National & Global Contest Rankings)",
+    "category": "playbooks",
+    "text": "Competitive Programming Profiles & Algorithmic Achievements \u2014 National & Global Contest Rankings [Timeframe: 2019-2026 | Stack: C++, Algorithms, Data Structures, Codeforces, LeetCode, CodeChef, GitHub] - **ACM-ICPC Kanpur-Mathura Regionals (2020\u201321):"
+  },
+  {
+    "child_id": "play_competitive_programming__sec2__c1",
+    "parent_id": "parent:play_competitive_programming:2",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (National & Global Contest Rankings)",
+    "category": "playbooks",
+    "text": "ICPC Kanpur-Mathura Regionals (2020\u201321):** Secured **41st rank** in the regional finals."
+  },
+  {
+    "child_id": "play_competitive_programming__sec2__c2",
+    "parent_id": "parent:play_competitive_programming:2",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (National & Global Contest Rankings)",
+    "category": "playbooks",
+    "text": "- **Google CodeJam Round 2 (2021):** Qualified among the **top 4,000 programmers worldwide** to advance to Round 2. - **Codenight v1 by MNIT Allahabad:** Secured **21st National rank** competing under the team handle **Alpha**."
+  },
+  {
+    "child_id": "play_competitive_programming__sec2__c3",
+    "parent_id": "parent:play_competitive_programming:2",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (National & Global Contest Rankings)",
+    "category": "playbooks",
+    "text": "mpeting under the team handle **Alpha**. - **Codathon \u2014 Inter-NIT Coding Competition (2020):** Secured **38th rank** among **4,000+ participants**."
+  },
+  {
+    "child_id": "play_competitive_programming__sec2__c4",
+    "parent_id": "parent:play_competitive_programming:2",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (National & Global Contest Rankings)",
+    "category": "playbooks",
+    "text": "th rank** among **4,000+ participants**. - **CodeChef September Mega Cook-Off (2019, Division 2):** Secured **65th Global rank** among **4,000+ participants**."
+  },
+  {
+    "child_id": "play_competitive_programming__sec3__c0",
+    "parent_id": "parent:play_competitive_programming:3",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Problem-Solving Approach & Academic Foundation)",
+    "category": "playbooks",
+    "text": "Competitive Programming Profiles & Algorithmic Achievements \u2014 Problem-Solving Approach & Academic Foundation [Timeframe: 2019-2026 | Stack: C++, Algorithms, Data Structures, Codeforces, LeetCode, CodeChef, GitHub] Completed a B.Tech in Computer Scien"
+  },
+  {
+    "child_id": "play_competitive_programming__sec3__c1",
+    "parent_id": "parent:play_competitive_programming:3",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Problem-Solving Approach & Academic Foundation)",
+    "category": "playbooks",
+    "text": "ub] Completed a B.Tech in Computer Science and Engineering at NIT Jamshedpur (2018\u20132022) with a **8.57/10 CGPA**."
+  },
+  {
+    "child_id": "play_competitive_programming__sec3__c2",
+    "parent_id": "parent:play_competitive_programming:3",
+    "doc_id": "play_competitive_programming",
+    "title": "Competitive Programming Profiles & Algorithmic Achievements (Problem-Solving Approach & Academic Foundation)",
+    "category": "playbooks",
+    "text": "Applies competitive programming fundamentals\u2014graph algorithms, dynamic programming, greedy optimization, backtracking, and asymptotic complexity analysis\u2014in Modern C++ (`C++17`/`C++20`) when designing low-latency backend services and data structures."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c0",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "High-Level Design (HLD) & Distributed Backend Engineering Playbook \u2014 Caching, Consistency & Tail Latency Principles [Timeframe: 2022-2026 | Stack: Distributed Systems, Kubernetes, Caching, Batch Processing, Azure Synapse, System Design] - **Explicit"
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c1",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "re Synapse, System Design] - **Explicit Consistency vs."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c2",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "Latency Trade-Offs:** Caching belongs wherever read-heavy workloads tolerate bounded eventual consistency."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c3",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "s tolerate bounded eventual consistency. As demonstrated during the Amazon miniTV cross-app SSO integration, preserving local client caching kept UI transitions fast while accepting brief transient staleness (1\u20132 cards) until background refresh."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c4",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "ss (1\u20132 cards) until background refresh. - **Protecting Tail Latency (p99):** Avoid unbounded parallel fan-out calls to external dependencies, where even a 1% slow response rate compounds across sub-requests into severe p99 degradation."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec1__c5",
+    "parent_id": "parent:play_hld_distributed_systems:1",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Caching, Consistency & Tail Latency Principles)",
+    "category": "playbooks",
+    "text": "ub-requests into severe p99 degradation. Enforce strict per-call timeouts, bounded retries with exponential backoff, and graceful fallback paths."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c0",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "High-Level Design (HLD) & Distributed Backend Engineering Playbook \u2014 Distributed Batch Jobs, Queues & Schema Contracts [Timeframe: 2022-2026 | Stack: Distributed Systems, Kubernetes, Caching, Batch Processing, Azure Synapse, System Design] - **Queue"
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c1",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "Azure Synapse, System Design] - **Queue Throughput & Workload Partitioning:** In high-volume data pipelines such as Microsoft's 1P Privacy Kubernetes batch jobs and Azure Synapse workflows, throughput bottlenecks typically stem from outdated runtime"
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c2",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "ks typically stem from outdated runtime configurations, skewed partitions, or unbatched I/O."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c3",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "Tuning worker concurrency and modernizing orchestration configs clears backlog queues reliably."
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c4",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "- **Defensive External Boundaries:** Treat every upstream API and dependency SDK as an untrusted boundary\u2014validate payload schemas explicitly, handle missing or null ordering metadata gracefully, and audit breaking changes incrementally before produc"
+  },
+  {
+    "child_id": "play_hld_distributed_systems__sec2__c5",
+    "parent_id": "parent:play_hld_distributed_systems:2",
+    "doc_id": "play_hld_distributed_systems",
+    "title": "High-Level Design (HLD) & Distributed Backend Engineering Playbook (Distributed Batch Jobs, Queues & Schema Contracts)",
+    "category": "playbooks",
+    "text": "king changes incrementally before production rollout."
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c0",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook \u2014 Low-Level Design & Object-Oriented Architecture [Timeframe: 2026 | Stack: C++17, C++20, Java, OOP, SOLID, Design Patterns] Clean Low-Level Design (LLD) separates volatile business ru"
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c1",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "ign (LLD) separates volatile business rules from core orchestration logic."
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c2",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "Having implemented all 23 Gang of Four (GoF) design patterns in Java, my default approach favors composition over inheritance and applies patterns strictly to solve concrete extensibility bottlenecks: - **Behavioral Extensibility:** Use Strategy and"
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c3",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "ioral Extensibility:** Use Strategy and State patterns to eliminate nested conditional branches in workflow engines, pricing rules, and rate limiters."
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c4",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "- **Decoupled Event Flows:** Use Observer and Command patterns to isolate side effects (auditing, cache invalidation, telemetry) from primary transaction paths."
+  },
+  {
+    "child_id": "play_lld_systems__sec1__c5",
+    "parent_id": "parent:play_lld_systems:1",
+    "doc_id": "play_lld_systems",
+    "title": "Low-Level Design (GoF Patterns) & Modern C++ Engineering Playbook (Low-Level Design & Object-Oriented Architecture)",
+    "category": "playbooks",
+    "text": "lemetry) from primary transaction paths. - **Controlled Object Creation:** Use Factory Method, Abstract Factory, and Builder patterns when constructing complex multi-stage configurations or external API clients."
+  }
+]

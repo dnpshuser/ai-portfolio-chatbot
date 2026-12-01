@@ -1,0 +1,90 @@
+{
+  "arch_blog_management": {
+    "file_path": "kb\\architecture\\arch_blog_management.md",
+    "content_hash": "d1543c222c819baf3f68d795bfc9a8e60279ca31fd6e9a6faaef9dc9f07956f6"
+  },
+  "arch_productivity_timer_pwa": {
+    "file_path": "kb\\architecture\\arch_productivity_timer_pwa.md",
+    "content_hash": "3e6152494a7a6fda5608d0d911915d13fe81114f58be811bea31158eead0f0e9"
+  },
+  "arch_rbac_rag_capstone": {
+    "file_path": "kb\\architecture\\arch_rbac_rag_capstone.md",
+    "content_hash": "0ab161e27e7e67b02956330c2c3a96351b4c36084fb0ca101d6d20cc2c48cc95"
+  },
+  "arch_spaced_repetition_pwa": {
+    "file_path": "kb\\architecture\\arch_spaced_repetition_pwa.md",
+    "content_hash": "641ee2078daeac4aa45915ff1a479cbf9ec7ef0567d440205c6f5778dc1f153e"
+  },
+  "arch_sudoku_solver": {
+    "file_path": "kb\\architecture\\arch_sudoku_solver.md",
+    "content_hash": "e9d3c9a069edd4e2f38d951877b8526055311e1edb100cfeae1226926527d89a"
+  },
+  "arch_prod_rag_pipeline": {
+    "file_path": "kb\\architecture\\prod_rag_pipeline.md",
+    "content_hash": "43adc8e0c0440557bb20be7f49f15b96f5bf75a44041651a697b1dbc096fd390"
+  },
+  "beh_amazon_minitv_sso": {
+    "file_path": "kb\\behavioral\\beh_amazon_minitv_delivery.md",
+    "content_hash": "88ab2f524ec709fe9c97ae29b98b202c062e3569f276170eba37d6a596240ac4"
+  },
+  "beh_data_driven_prioritization": {
+    "file_path": "kb\\behavioral\\beh_data_driven_prioritization.md",
+    "content_hash": "5c677d7f4dbeba08d8593e1865fabc08f26ea42e49db59c4cc789af3c7b09364"
+  },
+  "beh_msft_sdk_debugging": {
+    "file_path": "kb\\behavioral\\beh_msft_sdk_debugging.md",
+    "content_hash": "4edae5058b0050f4c8af7f658a5acb9e078b9c633315e22dea2d31cdaef3917d"
+  },
+  "beh_pcon_leadership": {
+    "file_path": "kb\\behavioral\\beh_pcon_leadership.md",
+    "content_hash": "2e0a98c461459cbc74f5ee4068f405519e60baf34056afcc139c68879c272b44"
+  },
+  "beh_production_outage_star": {
+    "file_path": "kb\\behavioral\\production_outage_star.md",
+    "content_hash": "bff43704a2ec4244361c8a3edae77b87a3209e9ad0eea251248e2d94cc6b38aa"
+  },
+  "exp_distributed_backend_impact": {
+    "file_path": "kb\\experience\\distributed_backend_impact.md",
+    "content_hash": "2167ccfbe71eea3c727e80bbfa7363fc5dfd2c197b23986b665618fe60c3fd01"
+  },
+  "exp_amazon_minitv": {
+    "file_path": "kb\\experience\\exp_amazon_sde.md",
+    "content_hash": "59189d0eb7daa37bcec7109adcd20d51171d43de219a04bf91550afb11779947"
+  },
+  "exp_infoedge_intern": {
+    "file_path": "kb\\experience\\exp_infoedge_intern.md",
+    "content_hash": "6ccaa65de0f29a9a1480bc509d4e236405e278f777b83c3da88747f06e3c67d3"
+  },
+  "exp_microsoft_1p_privacy": {
+    "file_path": "kb\\experience\\exp_microsoft_se2.md",
+    "content_hash": "478b9be2b8bbed3a0e338659fed26dc0872f15d62b471e6f3a2e64c1c9a804d4"
+  },
+  "exp_samsung_intern": {
+    "file_path": "kb\\experience\\exp_samsung_intern.md",
+    "content_hash": "a8fedf4e8200f4c49378dcd7149ea016e1ea8518b5b558cdbdf854d14db343d8"
+  },
+  "faq_career_and_role": {
+    "file_path": "kb\\faq\\career_and_role_faq.md",
+    "content_hash": "bffc7c5880c986234ce5a3212c1e26e2c42f86c381fb0de93799b616740649a6"
+  },
+  "faq_contact_and_availability": {
+    "file_path": "kb\\faq\\faq_contact_and_availability.md",
+    "content_hash": "1f52953abfdef50cb0361c6ce077cdf97222deb19744544eb045b296539886f7"
+  },
+  "play_cpp_python_llm_systems": {
+    "file_path": "kb\\playbooks\\cpp_python_llm_systems.md",
+    "content_hash": "02e3747a3b0cc0d9f46ec0111c18e356ead34f0d29a79181a1c7028c8e979f7e"
+  },
+  "play_competitive_programming": {
+    "file_path": "kb\\playbooks\\play_competitive_programming.md",
+    "content_hash": "c2231fe39be6555d30abbc80c692413a2b5d726f78fa51dbf63426825ca93b8d"
+  },
+  "play_hld_distributed_systems": {
+    "file_path": "kb\\playbooks\\play_hld_distributed_systems.md",
+    "content_hash": "6e90dda1b5e5ebbbbb565625b246d89d4d4943110aa06aaaba76271f35fdc77b"
+  },
+  "play_lld_systems": {
+    "file_path": "kb\\playbooks\\play_lld_systems.md",
+    "content_hash": "8f08475f9c8953d9d345c7b2673e5516dda8dd5197a8291dab546ca7aa458f7c"
+  }
+}
