@@ -4,7 +4,7 @@ import { buildXRayDrawer, renderAnswerWithCitations } from "./xray.js";
 const isLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
 const API_BASE_URL = isLocal
   ? "http://localhost:8000"
-  : "https://sunny-ai-portfolio-api.onrender.com/";
+  : "https://sunny-ai-portfolio-api.onrender.com";
 
 const chatFeed = document.getElementById("chat-feed");
 const chatForm = document.getElementById("chat-form");
